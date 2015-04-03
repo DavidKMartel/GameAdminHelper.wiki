@@ -8,6 +8,10 @@ Installation
 LoadModule php5_module modules/libphp5.so
 at the end of the LoadModule section.
 
+-In /etc/httpd/conf/httpd.conf, paste
+Include conf/extra/php5_module.conf
+at the end of the Include section.
+
 -If you are using arch, in /etc/httpd/conf/httpd.conf replace
 LoadModule mpm_event_module modules/mod_mpm_event.so
 with
