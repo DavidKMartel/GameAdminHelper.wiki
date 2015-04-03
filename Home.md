@@ -1,6 +1,7 @@
 Welcome to the GameAdminHelper wiki!
 
 Installation
+
 -Install apache, php, and the php plugin for apache
 
 -In /etc/httpd/conf/httpd.conf, paste
