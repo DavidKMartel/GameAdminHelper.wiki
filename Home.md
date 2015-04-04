@@ -4,7 +4,7 @@ Welcome to the GameAdminHelper wiki!
 
 -Install apache, php, and the php plugin for apache
 
--In /etc/httpd/conf/httpd.conf, paste
+-In /etc/httpd/conf/httpd.conf, paste<br>
 `LoadModule php5_module modules/libphp5.so`
 at the end of the LoadModule section.
 
