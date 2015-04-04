@@ -1,6 +1,6 @@
 Welcome to the GameAdminHelper wiki!
 
-Installation
+### Installation
 
 -Install apache, php, and the php plugin for apache
 
