@@ -25,9 +25,12 @@ extension=sockets.so
 
 ## Setting up TF2 Server
 
-***
 Follow the relevant guide from valve:
+
 https://wiki.teamfortress.com/wiki/Windows_dedicated_server
+
 https://wiki.teamfortress.com/wiki/Linux_dedicated_server
+
 More info
+
 https://wiki.teamfortress.com/wiki/Dedicated_server_configuration
