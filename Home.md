@@ -15,7 +15,19 @@ at the end of the Include section.
 -If you are using arch, in /etc/httpd/conf/httpd.conf replace
 LoadModule mpm_event_module modules/mod_mpm_event.so
 with
+
+
+
 LoadModule mpm_prefork_module modules/mod_mpm_prefork.so
 
 -In /etc/php/php.ini, uncomment
 extension=sockets.so
+
+## Setting up TF2 Server
+
+***
+Follow the relevant guide from valve:
+https://wiki.teamfortress.com/wiki/Windows_dedicated_server
+https://wiki.teamfortress.com/wiki/Linux_dedicated_server
+More info
+https://wiki.teamfortress.com/wiki/Dedicated_server_configuration
